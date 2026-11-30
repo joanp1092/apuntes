@@ -1,3 +1,5 @@
 programacion orientada  a objetivos
 principios SOLID
 patrones de diseño
+pagina web desarrollo de software
+ingenieria en software
