@@ -1,7 +1,9 @@
-programacion orientada  a objetivos
-principios SOLID
-patrones de diseño
-pagina web desarrollo de software
-ingenieria en software12
-trabajo realizado por el propietario del repositorio
-ingieneria de software
+
+(1)- disenodor grafico.
+
+(2)carrera o profesión: "Espero adquirir nuevos conocimientos, desarrollar mis habilidades,
+aprender herramientas útiles y aplicar lo aprendido en proyectos,
+de desarrollo de pagina  web y programacion".
+ 
+
+
