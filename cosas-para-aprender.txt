@@ -1,6 +1,5 @@
-<<<<<<< HEAD
-Quiero Aprender Python
-=======
-quiero aprender python y ingieneria  sistem
+quiero programar diseno web
 
->>>>>>> 39395b164b18caadc62495b24c9c090fa8a513c4
+
+
+
